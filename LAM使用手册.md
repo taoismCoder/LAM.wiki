@@ -10,3 +10,7 @@ $autoMaker = new AutoMakeFileParser();
 $autoMaker->parse($content)->makeFiles();
 ...
 ```
+```php
+// 一句话写法
+$rst = (new AutoMakeFileParser())->parse(Storage::get('exampleRaw.txt'))->makeFiles();
+```
